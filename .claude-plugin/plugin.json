@@ -1,0 +1,10 @@
+{
+  "name": "game-skills-roblox-gta6",
+  "description": "Game skills for Claude Code: build Roblox games (Luau, Rojo, security, DataStores, tycoon economy, Studio workflow) and create GTA 6 / gaming short-form content (hooks, 9:16 clips, rule checks). English and German.",
+  "version": "0.1.0",
+  "author": { "name": "Berger2012" },
+  "homepage": "https://github.com/Berger2012/claude-game-skills-roblox-gta6",
+  "repository": "https://github.com/Berger2012/claude-game-skills-roblox-gta6",
+  "license": "MIT",
+  "keywords": ["roblox", "luau", "gamedev", "gta6", "gta-vi", "tiktok", "shorts", "claude-code", "skills"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "game-skills-roblox-gta6",
+  "owner": {
+    "name": "Berger2012"
+  },
+  "plugins": [
+    {
+      "name": "game-skills-roblox-gta6",
+      "source": "./",
+      "description": "Roblox game development + GTA 6 / gaming creator skills for Claude Code."
+    }
+  ],
+  "description": "Game skills for Claude Code: Roblox game development and GTA 6 / gaming short-form video creation."
+}
